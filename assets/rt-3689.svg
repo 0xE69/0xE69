@@ -1,0 +1,440 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="844" viewBox="0 0 1120 844" role="img" aria-labelledby="name description">
+  <title id="name">RT-3689 • Classified red team personnel file</title>
+  <desc id="description">Callsign 0xE69, alias 2udox. An illustrated personnel record with a fictional fingerprint and a read-only terminal typing skills, tools and specialisations. The full text follows in the profile.</desc>
+  <style>
+    text { font-family:Consolas,'Liberation Mono','DejaVu Sans Mono',monospace; font-weight:700; font-variant-ligatures:none }
+    .entry { font-size:37px; font-weight:normal }
+    .moving {display:none}
+    .scan {opacity:0}
+    #still:target .moving {display:none}
+    #still:target .snapshot {display:inline}
+    #still:target * {animation:none !important}
+    @media (prefers-reduced-motion: no-preference) {
+      .moving {display:inline}
+      .snapshot {display:none}
+      .scan {animation: scan 9s -1.65s ease-in-out infinite}
+      .blink {animation: blink .95s steps(1) infinite}
+      .timebar {animation: clock 9s -1.65s linear infinite}
+      .led {animation: breathe 2.1s ease-in-out infinite alternate}
+    }
+    @keyframes scan {
+      0% {transform:translateY(-15px);opacity:0}
+      7%,29% {opacity:.9}
+      40%,100% {transform:translateY(235px);opacity:0}
+    }
+    @keyframes page { 0%,32.45% {opacity:1} 33.33%,100% {opacity:0} }
+    @keyframes blink {0%,100% {opacity:1} 66% {opacity:0} }
+    @keyframes breathe {from {opacity:.4} to {opacity:1}}
+    @keyframes clock {from {transform:scaleX(0)} to {transform:scaleX(1)}}
+    .screen0 { animation: page 27s -1.65s linear infinite both }
+    @keyframes p0l0 { 0%, 1.444% { transform:translateX(0); animation-timing-function:steps(14,end) } 8.600%, 100% { transform:translateX(316.4px) } }
+    @keyframes p0l0c { 0% {opacity:0} 1.444% {opacity:1} 11.156%, 100% {opacity:0} }
+    @keyframes p0l1 { 0%, 11.156% { transform:translateX(0); animation-timing-function:steps(33,end) } 19.039%, 100% { transform:translateX(745.8px) } }
+    @keyframes p0l1c { 0% {opacity:0} 11.156% {opacity:1} 20.483%, 100% {opacity:0} }
+    @keyframes p0l1m { 0% {opacity:0} 11.156%,100% {opacity:1} }
+    @keyframes p0l2 { 0%, 20.483% { transform:translateX(0); animation-timing-function:steps(35,end) } 28.844%, 100% { transform:translateX(791px) } }
+    @keyframes p0l2c { 0% {opacity:0} 20.483% {opacity:1} 30.289%, 100% {opacity:0} }
+    @keyframes p0l2m { 0% {opacity:0} 20.483%,100% {opacity:1} }
+    @keyframes p0l3 { 0%, 30.289% { transform:translateX(0); animation-timing-function:steps(35,end) } 38.650%, 100% { transform:translateX(791px) } }
+    @keyframes p0l3c { 0% {opacity:0} 30.289% {opacity:1} 40.094%, 100% {opacity:0} }
+    @keyframes p0l3m { 0% {opacity:0} 30.289%,100% {opacity:1} }
+    @keyframes p0l4 { 0%, 40.094% { transform:translateX(0); animation-timing-function:steps(25,end) } 46.067%, 100% { transform:translateX(565px) } }
+    @keyframes p0l4c { 0% {opacity:0} 40.094% {opacity:1} 47.511%, 100% {opacity:0} }
+    @keyframes p0l4m { 0% {opacity:0} 40.094%,100% {opacity:1} }
+    @keyframes p0l5 { 0%, 47.511% { transform:translateX(0); animation-timing-function:steps(38,end) } 56.589%, 100% { transform:translateX(858.8px) } }
+    @keyframes p0l5c { 0% {opacity:0} 47.511% {opacity:1} 99.778%, 100% {opacity:0} }
+    @keyframes p0l5m { 0% {opacity:0} 47.511%,100% {opacity:1} }
+    .screen1 { animation: page 27s -19.65s linear infinite both }
+    @keyframes p1l0 { 0%, 1.444% { transform:translateX(0); animation-timing-function:steps(13,end) } 8.089%, 100% { transform:translateX(293.8px) } }
+    @keyframes p1l0c { 0% {opacity:0} 1.444% {opacity:1} 10.644%, 100% {opacity:0} }
+    @keyframes p1l1 { 0%, 10.644% { transform:translateX(0); animation-timing-function:steps(37,end) } 19.483%, 100% { transform:translateX(836.2px) } }
+    @keyframes p1l1c { 0% {opacity:0} 10.644% {opacity:1} 20.928%, 100% {opacity:0} }
+    @keyframes p1l1m { 0% {opacity:0} 10.644%,100% {opacity:1} }
+    @keyframes p1l2 { 0%, 20.928% { transform:translateX(0); animation-timing-function:steps(31,end) } 28.333%, 100% { transform:translateX(700.6px) } }
+    @keyframes p1l2c { 0% {opacity:0} 20.928% {opacity:1} 29.778%, 100% {opacity:0} }
+    @keyframes p1l2m { 0% {opacity:0} 20.928%,100% {opacity:1} }
+    @keyframes p1l3 { 0%, 29.778% { transform:translateX(0); animation-timing-function:steps(31,end) } 37.183%, 100% { transform:translateX(700.6px) } }
+    @keyframes p1l3c { 0% {opacity:0} 29.778% {opacity:1} 38.628%, 100% {opacity:0} }
+    @keyframes p1l3m { 0% {opacity:0} 29.778%,100% {opacity:1} }
+    @keyframes p1l4 { 0%, 38.628% { transform:translateX(0); animation-timing-function:steps(34,end) } 46.750%, 100% { transform:translateX(768.4px) } }
+    @keyframes p1l4c { 0% {opacity:0} 38.628% {opacity:1} 48.194%, 100% {opacity:0} }
+    @keyframes p1l4m { 0% {opacity:0} 38.628%,100% {opacity:1} }
+    @keyframes p1l5 { 0%, 48.194% { transform:translateX(0); animation-timing-function:steps(36,end) } 56.794%, 100% { transform:translateX(813.6px) } }
+    @keyframes p1l5c { 0% {opacity:0} 48.194% {opacity:1} 99.778%, 100% {opacity:0} }
+    @keyframes p1l5m { 0% {opacity:0} 48.194%,100% {opacity:1} }
+    .screen2 { animation: page 27s -10.65s linear infinite both }
+    @keyframes p2l0 { 0%, 1.444% { transform:translateX(0); animation-timing-function:steps(23,end) } 13.200%, 100% { transform:translateX(519.8px) } }
+    @keyframes p2l0c { 0% {opacity:0} 1.444% {opacity:1} 15.756%, 100% {opacity:0} }
+    @keyframes p2l1 { 0%, 15.756% { transform:translateX(0); animation-timing-function:steps(38,end) } 24.833%, 100% { transform:translateX(858.8px) } }
+    @keyframes p2l1c { 0% {opacity:0} 15.756% {opacity:1} 26.278%, 100% {opacity:0} }
+    @keyframes p2l1m { 0% {opacity:0} 15.756%,100% {opacity:1} }
+    @keyframes p2l2 { 0%, 26.278% { transform:translateX(0); animation-timing-function:steps(26,end) } 32.489%, 100% { transform:translateX(587.6px) } }
+    @keyframes p2l2c { 0% {opacity:0} 26.278% {opacity:1} 33.933%, 100% {opacity:0} }
+    @keyframes p2l2m { 0% {opacity:0} 26.278%,100% {opacity:1} }
+    @keyframes p2l3 { 0%, 33.933% { transform:translateX(0); animation-timing-function:steps(32,end) } 41.578%, 100% { transform:translateX(723.2px) } }
+    @keyframes p2l3c { 0% {opacity:0} 33.933% {opacity:1} 43.022%, 100% {opacity:0} }
+    @keyframes p2l3m { 0% {opacity:0} 33.933%,100% {opacity:1} }
+    @keyframes p2l4 { 0%, 43.022% { transform:translateX(0); animation-timing-function:steps(28,end) } 49.711%, 100% { transform:translateX(632.8px) } }
+    @keyframes p2l4c { 0% {opacity:0} 43.022% {opacity:1} 51.156%, 100% {opacity:0} }
+    @keyframes p2l4m { 0% {opacity:0} 43.022%,100% {opacity:1} }
+    @keyframes p2l5 { 0%, 51.156% { transform:translateX(0); animation-timing-function:steps(38,end) } 60.233%, 100% { transform:translateX(858.8px) } }
+    @keyframes p2l5c { 0% {opacity:0} 51.156% {opacity:1} 99.778%, 100% {opacity:0} }
+    @keyframes p2l5m { 0% {opacity:0} 51.156%,100% {opacity:1} }
+  </style>
+  <rect width="1120" height="844" fill="#0c0b0c"/>
+
+  <defs>
+    <path id="type-A" d="M0 64V18L16 0H37L51 18V64H36V47H15V64ZM15 34H36V22L30 14H21L15 22Z"/>
+    <path id="type-C" d="M12 0H50V14H19L15 18V46L19 50H50V64H12L0 52V12Z"/>
+    <path id="type-D" d="M0 0H39L52 13V51L39 64H0ZM15 14V50H31L37 44V20L31 14Z"/>
+    <path id="type-E" d="M0 0H47V14H15V25H41V38H15V50H47V64H0Z"/>
+    <path id="type-I" d="M0 0H16V64H0Z"/>
+    <path id="type-L" d="M0 0H15V50H45V64H0Z"/>
+    <path id="type-M" d="M0 64V0H17L32 29L47 0H64V64H49V27L35 53H29L15 27V64Z"/>
+    <path id="type-R" d="M0 0H41L51 10V32L41 42L54 64H36L24 43H15V64H0ZM15 14V30H32L36 26V18L32 14Z"/>
+    <path id="type-S" d="M11 0H49V14H18L15 17V22L18 25H40L51 36V53L40 64H1V50H33L36 47V42L33 39H11L0 28V11Z"/>
+    <path id="type-T" d="M0 0H52V14H34V64H18V14H0Z"/>
+    <path id="type-F" d="M0 0H47V14H15V26H40V40H15V64H0Z"/>
+    <linearGradient id="stock" x2="0.75" y2="1">
+      <stop stop-color="#eddfc3"/><stop offset=".58" stop-color="#f9eed7"/><stop offset="1" stop-color="#e3d2b3"/>
+    </linearGradient>
+    <linearGradient id="fold">
+      <stop stop-color="#6c5439" stop-opacity="0"/><stop offset=".49" stop-color="#704416" stop-opacity=".12"/>
+      <stop offset=".52" stop-color="#fffdf9" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="laser" x2="0" y2="1">
+      <stop stop-color="#fa2514" stop-opacity="0"/><stop offset="1" stop-color="#fc271b" stop-opacity=".53"/>
+    </linearGradient>
+    <pattern id="wear" width="96" height="54" patternUnits="userSpaceOnUse">
+      <path stroke="#fff0d4" d="M69.4 15.1l2.9 0.8 M29 3.3l0.8 0.1 M14.9 3.9l1.2 0.4 M26.4 41l1.2 0.3 M78.5 25.5l2.1 0.8 M92.5 20.8l3.3 0 M0 50.9l1.3 0 M85.9 25.2l2.4 0.9 M15.9 18l2 0.4 M11 7.9l2.1 0.9 M7 45.1l0.7 1 M56.2 48.2l1.5 0.5 M82.5 50.3l0.7 0.3 M36.7 45.4l2.2 0.2 M63.7 51.6l0.7 0.4 M14.1 28.3l3.2 0 M31.2 21.8l0.8 0.5 M56.3 26.3l1.3 0.4 M52.3 13.5l0.9 0.4 M87.4 27.2l2.4 0.6 M39.6 50.8l1 1 M9.1 7l2.9 0.5 M89.1 48.8l2.6 0.4 M42.4 25.7l1.1 0.6 M27.7 30.1l1 0.9 M64.9 14.8l1.5 1 M26.8 34.8l3.4 0.2 M2.7 18.9l1 0.8 M50.7 22.6l0.7 0.7 M37.9 28.9l1.1 1 M88.5 2.8l0.5 0 M68.5 38.4l2 0.5 M81.8 53.2l1.4 0.2 M57.1 9.3l2.6 0.3 M62.5 23.8l2.2 0.9 M32 15.5l2.2 0.8 M54.5 19l2 0.7 M29.1 2.1l2.6 0 M82.3 22.1l1.1 0.5 M54.6 36.6l1.1 0.6 M78.2 38.4l0.7 0.1 M15.1 25l1.2 0.3 M60 26.5l1.5 0.8 M9.4 20.5l2.7 0.6 M83.4 8l2.7 0.8 M6.5 15.8l2.7 0.7 M83.6 38.7l1.1 0.3 M86 7.5l1.8 1.1 M69.2 32l1.1 0.6 M20 5.6l2.9 0.6 M39.7 26.5l3.2 0.9 M3.2 19.9l2.1 0.5 M16.3 7.2l1.7 0.9 M82.4 36.7l1.9 1 M52.4 40.3l2.4 0.2 M30.3 52.4l1.6 0.8 M12.1 27.6l2.9 1 M48 37.5l2.7 1 M39 25.5l2.2 1 M42.2 32.2l3.1 0.8 M20.1 44.3l1.8 1.1 M66.2 12.1l0.9 1 M36.4 4.9l0.9 0.4 M66.6 25.2l1.6 0.4 M13.2 9l1 0.8 M23.1 44l1.4 0.6 M20.2 21.5l3.1 0.8 M80.8 26.4l2.2 0.8 M30 38.5l3.4 0.8 M20.3 34.5l3.2 0.9 M87.6 10.4l2 0.3 M22.6 29.2l2.7 0.8 M34.7 11.1l1.1 0.9 M95.3 18.5l1.6 0.7 M5.9 8.2l2.2 1 M67 50.8l2.1 0.7 M19.1 23l1.3 0.3 M27.5 25.2l0.5 1 M16.4 41l2.2 0.1 M73.5 19.5l0.9 1.1 M46 37.4l2.3 0.9 M58.2 15l1.9 0.5 M93.5 21.3l1.3 0.7 M58.4 48.6l2.7 0.2 M9.9 26.5l1.2 0.7 M11.7 53.2l3.4 1.1 M2.8 11.5l1.9 1 M78.9 12l0.8 1 M54.9 13.5l3.4 0.8 M64.6 33.5l1.9 0.3 M9.6 27l3 0.5 M19.8 22.4l2.9 0.8 M2.5 33l3.2 0.1 M47.5 15.8l2.9 0.4 M48.2 1l0.7 0.3 M27.2 50.1l2.6 0.6 M1.4 27.5l1.9 0.6 M48.8 22.2l2.6 0.8 M1.6 27.2l3.2 0.4 M32.1 21.9l1.3 1 M31.2 47.5l2 0 M2.9 4.1l1.5 0.9 M41 9.1l0.6 0.3 M35.2 47.1l2.1 0.8 M9.4 36.4l1.5 0.5 M25.8 24.5l2.4 0.9 M74.7 14.1l1.5 1.1 M62.6 35.9l2.7 0.2 M55.6 39.5l1.8 0.6 M64.9 18.2l1.4 0.1 " stroke-width="1.65"/>
+    </pattern>
+    <pattern id="fibre" width="191" height="93" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)">
+      <path stroke="#4b2b0f" d="M69.4 15.1l2.9 0.8 M29 3.3l0.8 0.1 M14.9 3.9l1.2 0.4 M26.4 41l1.2 0.3 M78.5 25.5l2.1 0.8 M92.5 20.8l3.3 0 M0 50.9l1.3 0 M85.9 25.2l2.4 0.9 M15.9 18l2 0.4 M11 7.9l2.1 0.9 M7 45.1l0.7 1 M56.2 48.2l1.5 0.5 M82.5 50.3l0.7 0.3 M36.7 45.4l2.2 0.2 M63.7 51.6l0.7 0.4 M14.1 28.3l3.2 0 M31.2 21.8l0.8 0.5 M56.3 26.3l1.3 0.4 M52.3 13.5l0.9 0.4 M87.4 27.2l2.4 0.6 M39.6 50.8l1 1 M9.1 7l2.9 0.5 M89.1 48.8l2.6 0.4 M42.4 25.7l1.1 0.6 M27.7 30.1l1 0.9 M64.9 14.8l1.5 1 M26.8 34.8l3.4 0.2 M2.7 18.9l1 0.8 M50.7 22.6l0.7 0.7 M37.9 28.9l1.1 1 M88.5 2.8l0.5 0 M68.5 38.4l2 0.5 M81.8 53.2l1.4 0.2 M57.1 9.3l2.6 0.3 M62.5 23.8l2.2 0.9 M32 15.5l2.2 0.8 M54.5 19l2 0.7 M29.1 2.1l2.6 0 M82.3 22.1l1.1 0.5 M54.6 36.6l1.1 0.6 M78.2 38.4l0.7 0.1 M15.1 25l1.2 0.3 M60 26.5l1.5 0.8 M9.4 20.5l2.7 0.6 M83.4 8l2.7 0.8 M6.5 15.8l2.7 0.7 M83.6 38.7l1.1 0.3 M86 7.5l1.8 1.1 M69.2 32l1.1 0.6 M20 5.6l2.9 0.6 M39.7 26.5l3.2 0.9 M3.2 19.9l2.1 0.5 M16.3 7.2l1.7 0.9 M82.4 36.7l1.9 1 M52.4 40.3l2.4 0.2 M30.3 52.4l1.6 0.8 M12.1 27.6l2.9 1 M48 37.5l2.7 1 M39 25.5l2.2 1 M42.2 32.2l3.1 0.8 M20.1 44.3l1.8 1.1 M66.2 12.1l0.9 1 M36.4 4.9l0.9 0.4 M66.6 25.2l1.6 0.4 M13.2 9l1 0.8 M23.1 44l1.4 0.6 M20.2 21.5l3.1 0.8 M80.8 26.4l2.2 0.8 M30 38.5l3.4 0.8 M20.3 34.5l3.2 0.9 M87.6 10.4l2 0.3 M22.6 29.2l2.7 0.8 M34.7 11.1l1.1 0.9 M95.3 18.5l1.6 0.7 M5.9 8.2l2.2 1 M67 50.8l2.1 0.7 M19.1 23l1.3 0.3 M27.5 25.2l0.5 1 M16.4 41l2.2 0.1 M73.5 19.5l0.9 1.1 M46 37.4l2.3 0.9 M58.2 15l1.9 0.5 M93.5 21.3l1.3 0.7 M58.4 48.6l2.7 0.2 M9.9 26.5l1.2 0.7 M11.7 53.2l3.4 1.1 M2.8 11.5l1.9 1 M78.9 12l0.8 1 M54.9 13.5l3.4 0.8 M64.6 33.5l1.9 0.3 M9.6 27l3 0.5 M19.8 22.4l2.9 0.8 M2.5 33l3.2 0.1 M47.5 15.8l2.9 0.4 M48.2 1l0.7 0.3 M27.2 50.1l2.6 0.6 M1.4 27.5l1.9 0.6 M48.8 22.2l2.6 0.8 M1.6 27.2l3.2 0.4 M32.1 21.9l1.3 1 M31.2 47.5l2 0 M2.9 4.1l1.5 0.9 M41 9.1l0.6 0.3 M35.2 47.1l2.1 0.8 M9.4 36.4l1.5 0.5 M25.8 24.5l2.4 0.9 M74.7 14.1l1.5 1.1 M62.6 35.9l2.7 0.2 M55.6 39.5l1.8 0.6 M64.9 18.2l1.4 0.1 " stroke-width="1.4"/>
+      <path stroke="#976b3b" d="M4 60l33 -2m12 21l15 -1m88 -36l14 2m-24 -37l-15 -1M101 79l48 -3"/>
+    </pattern>
+    <pattern id="rule" width="13" height="7" patternUnits="userSpaceOnUse"><path d="M0 3h8" stroke="#2b2119" stroke-width="2"/></pattern>
+    <clipPath id="print"><path d="M21 199C-16 98 14 11 110 6C210 1 249 111 216 206C190 264 66 274 21 199Z"/></clipPath>
+    <clipPath id="plate"><rect x="29" y="65" width="268" height="260"/></clipPath>
+    <clipPath id="paper"><path d="M0 0H1120V356L1096 380H0Z"/></clipPath>
+  </defs>
+  <!-- Sheet 01. The print is decorative and generated from curves. -->
+  <g clip-path="url(#paper)">
+    <rect width="1120" height="380" fill="url(#stock)"/>
+    <rect width="1120" height="380" fill="url(#fibre)" opacity=".12"/>
+    <path fill="url(#fold)" d="M646 0h69l-26 380h-69z"/>
+    <path d="M0 0H1120V9H0Z" fill="#cb3022"/>
+    <path d="M0 9H1120V14H0Z" fill="#231815"/>
+    <g fill="#231d17">
+      <rect x="31" y="32" width="264" height="43"/>
+      <text x="163" y="62" font-size="27" text-anchor="middle" letter-spacing="3" fill="#fff1d2">RT / 3689</text>
+      <path fill="none" stroke="#241e19" stroke-width="3" d="M32 75v246h262V75"/>
+      <path d="M330 42H1092V45H330zM330 153H1092V158H330z"/>
+      <rect x="346" y="29" width="287" height="26" fill="#f0e2c8"/>
+      <text x="359" y="50" font-size="23" letter-spacing="2">PERSONNEL RECORD</text>
+    </g>
+    <g transform="translate(64 86) rotate(-12 98 111) scale(.865)">
+      <g clip-path="url(#print)">
+        <path fill="none" d="M183 266 C183 215 96 197 115 115 C116 130.0 111 130.0 115 115 C116 197 145 159 188 260 M176.1 266 C171.5 215 89.9 197 108.9 115 C109.9 120.9 117.1 120.9 121.1 115 C122.1 197 150.6 159 193.6 260 M169.1 266 C160 215 83.9 197 102.9 115 C103.9 111.8 123.1 111.8 127.1 115 C128.1 197 156.2 159 199.2 260 M162.2 266 C148.5 215 77.8 197 96.8 115 C97.8 102.6 129.2 102.6 133.2 115 C134.2 197 161.8 159 204.8 260 M155.2 266 C137 215 71.8 197 90.8 115 C91.8 93.5 135.2 93.5 139.2 115 C140.2 197 167.4 159 210.4 260 M148.3 266 C125.5 215 65.7 197 84.7 115 C85.7 84.5 141.3 84.5 145.3 115 C146.3 197 173.1 159 216.1 260 M141.3 266 C114 215 59.7 197 78.7 115 C79.7 75.4 147.3 75.4 151.3 115 C152.3 197 178.7 159 221.7 260 M134.4 266 C102.5 215 53.599999999999994 197 72.6 115 C73.6 66.2 153.4 66.2 157.4 115 C158.4 197 184.3 159 227.3 260 M127.4 266 C91 215 47.599999999999994 197 66.6 115 C67.6 57.1 159.4 57.1 163.4 115 C164.4 197 189.9 159 232.9 260 M120.5 266 C79.5 215 41.5 197 60.5 115 C61.5 48.0 165.5 48.0 169.5 115 C170.5 197 195.5 159 238.5 260 M113.6 266 C68 215 35.4 197 54.4 115 C55.4 38.9 171.6 38.9 175.6 115 C176.6 197 201.1 159 244.1 260 M106.6 266 C56.5 215 29.4 197 48.4 115 C49.4 29.8 177.6 29.8 181.6 115 C182.6 197 206.7 159 249.7 260 M99.7 266 C45 215 23.299999999999997 197 42.3 115 C43.3 20.6 183.7 20.6 187.7 115 C188.7 197 212.3 159 255.3 260 M92.7 266 C33.5 215 17.299999999999997 197 36.3 115 C37.3 11.5 189.7 11.5 193.7 115 C194.7 197 217.9 159 260.9 260 M85.8 266 C22 215 11.2 197 30.2 115 C31.2 2.5 195.8 2.5 199.8 115 C200.8 197 223.6 159 266.6 260 M78.8 266 C10.5 215 5.199999999999999 197 24.2 115 C25.2 -6.6 201.8 -6.6 205.8 115 C206.8 197 229.2 159 272.2 260 M71.9 266 C-1 215 -0.8999999999999986 197 18.1 115 C19.1 -15.8 207.9 -15.8 211.9 115 C212.9 197 234.8 159 277.8 260 M64.9 266 C-12.5 215 -6.9 197 12.1 115 C13.1 -24.9 213.9 -24.9 217.9 115 C218.9 197 240.4 159 283.4 260 M58 266 C-24 215 -13 197 6 115 C7 -34.0 220 -34.0 224 115 C225 197 246 159 289 260 M-9 90 Q8 203 54 258 M-9 103 Q7 210 48 258 M-9 116 Q6 217 42 258 M-9 129 Q5 224 36 258 M-9 142 Q4 231 30 258 M-9 155 Q3 238 24 258 M-9 168 Q2 245 18 258 M-9 181 Q1 252 12 258 M-9 194 Q0 259 6 258 M-9 207 Q-1 266 0 258 M-9 220 Q-2 273 -6 258 M-9 233 Q-3 280 -12 258 " stroke="#221e19" stroke-linecap="round" stroke-width="3.4" stroke-dasharray="61 1 153 2.6 27 1.7 44 0.8"/>
+        <rect width="240" height="265" fill="url(#wear)" opacity=".34"/>
+      </g>
+    </g>
+    <path stroke="#b02a1c" fill="none" stroke-width="3" d="M45 107V89h18M264 89h18v18M45 288v18h18M264 306h18v-18"/>
+    <g clip-path="url(#plate)">
+      <g class="scan">
+        <path d="M33 41H293V91H33Z" fill="url(#laser)"/>
+        <path d="M33 91H293" stroke="#f62612" stroke-width="4"/>
+        <path d="M33 84l12 7-12 7zM293 84l-12 7 12 7z" fill="#b72e19"/>
+      </g>
+    </g>
+    <path fill="#231d17" d="M0 0h1v29h-1ZM4.2 0h1v29h-1ZM8.3 0h2v29h-2ZM12.5 0h4v29h-4ZM16.6 0h2v29h-2ZM20.8 0h3v29h-3ZM24.9 0h3v29h-3ZM29.1 0h2v29h-2ZM33.2 0h4v29h-4ZM37.4 0h1v29h-1ZM41.5 0h3v29h-3ZM45.7 0h1v29h-1ZM49.8 0h2v29h-2ZM54 0h3v29h-3ZM58.1 0h1v29h-1ZM62.3 0h1v29h-1ZM66.4 0h4v29h-4ZM70.6 0h2v29h-2ZM74.7 0h2v29h-2ZM78.9 0h3v29h-3ZM83 0h1v29h-1ZM87.2 0h3v29h-3ZM91.3 0h3v29h-3ZM95.5 0h2v29h-2ZM99.6 0h3v29h-3ZM103.8 0h4v29h-4ZM107.9 0h2v29h-2ZM112.1 0h2v29h-2ZM116.2 0h3v29h-3ZM120.4 0h3v29h-3ZM124.5 0h1v29h-1ZM128.7 0h3v29h-3ZM132.8 0h1v29h-1ZM137 0h1v29h-1ZM141.1 0h2v29h-2ZM145.3 0h4v29h-4ZM149.4 0h4v29h-4ZM153.6 0h2v29h-2ZM157.7 0h4v29h-4ZM161.9 0h3v29h-3ZM166 0h2v29h-2ZM170.2 0h3v29h-3ZM174.3 0h4v29h-4ZM178.5 0h1v29h-1ZM182.6 0h2v29h-2ZM186.8 0h1v29h-1ZM190.9 0h1v29h-1ZM195.1 0h3v29h-3ZM199.2 0h1v29h-1ZM203.4 0h4v29h-4ZM207.5 0h3v29h-3ZM211.7 0h2v29h-2ZM215.8 0h1v29h-1ZM220 0h1v29h-1ZM224.1 0h2v29h-2ZM228.3 0h1v29h-1ZM232.4 0h4v29h-4ZM236.6 0h2v29h-2ZM240.7 0h1v29h-1ZM244.9 0h2v29h-2ZM249 0h2v29h-2ZM253.2 0h1v29h-1ZM257.3 0h3v29h-3ZM261.5 0h4v29h-4Z" transform="translate(31 333)"/>
+    <g fill="#201b17" fill-rule="evenodd" transform="translate(332 77) scale(0.63694 0.8125)"><use xlink:href="#type-R" x="0"/><use xlink:href="#type-E" x="60"/><use xlink:href="#type-D" x="113"/><use xlink:href="#type-T" x="194"/><use xlink:href="#type-E" x="252"/><use xlink:href="#type-A" x="305"/><use xlink:href="#type-M" x="362"/><use xlink:href="#type-F" x="455"/><use xlink:href="#type-I" x="508"/><use xlink:href="#type-L" x="530"/><use xlink:href="#type-E" x="581"/></g>
+    <g transform="rotate(-7 920 91)">
+      <path d="M765 42H1082V138H765Z" fill="#efe0c5" stroke="#bb2b1d" stroke-width="6"/>
+      <path d="M774 51H1073V129H774Z" fill="none" stroke="#bb2b1d" stroke-width="2"/>
+      <g fill="#bb2b1d" fill-rule="evenodd" transform="translate(785 65) scale(0.56442 0.78125)"><use xlink:href="#type-C" x="0"/><use xlink:href="#type-L" x="57"/><use xlink:href="#type-A" x="109"/><use xlink:href="#type-S" x="167"/><use xlink:href="#type-S" x="225"/><use xlink:href="#type-I" x="283"/><use xlink:href="#type-F" x="306"/><use xlink:href="#type-I" x="360"/><use xlink:href="#type-E" x="383"/><use xlink:href="#type-D" x="437"/></g>
+      <rect x="761" y="38" width="325" height="104" fill="url(#wear)" opacity=".71"/>
+    </g>
+    <g fill="#2a231c" font-size="30">
+      <g fill="#67543f" font-size="24" letter-spacing="1.6">
+        <text x="332" y="202">CALLSIGN</text><text x="332" y="252">ASSIGNMENT</text>
+        <text x="332" y="302">EMPLOYER</text><text x="332" y="352">HANDLING</text>
+      </g>
+      <path fill="url(#rule)" opacity=".47" d="M330 214h760v7H330Zm0 50h760v7H330Zm0 50h760v7H330Z"/>
+      <text x="548" y="203" font-size="37">0xE69</text>
+      <text x="800" y="202" font-size="24" letter-spacing="1.6" fill="#67543f">ALIAS</text>
+      <text x="954" y="202">2udox</text>
+      <text x="548" y="252">RED TEAM OPERATOR</text>
+      <path d="M546 277l235 -3-1 28-234 3zM552 275h226v29H552Z" fill="#191715"/>
+      <text x="838" y="302">FORTUNE 100</text>
+      <text x="548" y="352" fill="#a82618">EYES ONLY</text>
+      <text x="958" y="350" fill="#67543f" font-size="22">01 / 01</text>
+    </g>
+    <path fill="#ad967a" d="M1096 380v-24h24z"/>
+  </g>
+  <!-- Read-only playback. These labels are text, with no shell or scripts. -->
+  <g>
+    <rect y="380" width="1120" height="66" fill="#201819"/>
+    <path fill="none" stroke="#ff503c" stroke-width="5" d="M38 401l14 13-14 13M56 427h21"/>
+    <text x="98" y="426" font-size="29" fill="#faeccc" letter-spacing="1">RED CELL <tspan fill="#ff503c">//</tspan> OPERATOR TERMINAL</text>
+    <circle class="led" cx="903" cy="416" r="8" fill="#ff503c"/>
+    <text x="36" y="514" font-size="37" fill="#ff5742" textLength="358" lengthAdjust="spacingAndGlyphs">0xE69@redcell:~$</text>
+    <g class="moving">
+    <g class="screen0">
+      <text x="1079" y="426" fill="#ffeacf" text-anchor="end" font-size="28" letter-spacing="2">01 / 03</text>
+      <g transform="translate(416 514)">
+        <text class="entry" textLength="316.4" lengthAdjust="spacingAndGlyphs" fill="#fff2d9">cat skills.txt</text>
+        <g style="animation:p0l0 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p0l0c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 575)" style="animation: p0l1m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 575)">
+        <text class="entry" textLength="745.8" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Run authorised red team exercises</text>
+        <g style="animation:p0l1 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p0l1c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 629)" style="animation: p0l2m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 629)">
+        <text class="entry" textLength="791" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Build security tools and automation</text>
+        <g style="animation:p0l2 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p0l2c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 683)" style="animation: p0l3m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 683)">
+        <text class="entry" textLength="791" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Analyse network and memory evidence</text>
+        <g style="animation:p0l3 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p0l3c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 737)" style="animation: p0l4m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 737)">
+        <text class="entry" textLength="565" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Harden enterprise systems</text>
+        <g style="animation:p0l4 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p0l4c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 791)" style="animation: p0l5m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 791)">
+        <text class="entry" textLength="858.8" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Code in Python, Go, Bash, C++ and Java</text>
+        <g style="animation:p0l5 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p0l5c 9s -1.65s steps(1,end) infinite">
+            <rect class="blink" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="screen1">
+      <text x="1079" y="426" fill="#ffeacf" text-anchor="end" font-size="28" letter-spacing="2">02 / 03</text>
+      <g transform="translate(416 514)">
+        <text class="entry" textLength="293.8" lengthAdjust="spacingAndGlyphs" fill="#fff2d9">cat tools.txt</text>
+        <g style="animation:p1l0 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p1l0c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 575)" style="animation: p1l1m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 575)">
+        <text class="entry" textLength="836.2" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Cobalt Strike / Metasploit / Impacket</text>
+        <g style="animation:p1l1 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p1l1c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 629)" style="animation: p1l2m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 629)">
+        <text class="entry" textLength="700.6" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Wireshark / Zeek / Snort / Nmap</text>
+        <g style="animation:p1l2 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p1l2c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 683)" style="animation: p1l3m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 683)">
+        <text class="entry" textLength="700.6" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Volatility / Memoryze / Binwalk</text>
+        <g style="animation:p1l3 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p1l3c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 737)" style="animation: p1l4m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 737)">
+        <text class="entry" textLength="768.4" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Burp Suite / OWASP ZAP / mitmproxy</text>
+        <g style="animation:p1l4 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p1l4c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 791)" style="animation: p1l5m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 791)">
+        <text class="entry" textLength="813.6" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">AWS / Azure / Kubernetes / Terraform</text>
+        <g style="animation:p1l5 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p1l5c 9s -1.65s steps(1,end) infinite">
+            <rect class="blink" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="screen2">
+      <text x="1079" y="426" fill="#ffeacf" text-anchor="end" font-size="28" letter-spacing="2">03 / 03</text>
+      <g transform="translate(416 514)">
+        <text class="entry" textLength="519.8" lengthAdjust="spacingAndGlyphs" fill="#fff2d9">cat specialisations.txt</text>
+        <g style="animation:p2l0 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p2l0c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 575)" style="animation: p2l1m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 575)">
+        <text class="entry" textLength="858.8" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Offensive security &amp; threat simulation</text>
+        <g style="animation:p2l1 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p2l1c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 629)" style="animation: p2l2m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 629)">
+        <text class="entry" textLength="587.6" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Real-time threat detection</text>
+        <g style="animation:p2l2 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p2l2c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 683)" style="animation: p2l3m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 683)">
+        <text class="entry" textLength="723.2" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Cloud security &amp; network defence</text>
+        <g style="animation:p2l3 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p2l3c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 737)" style="animation: p2l4m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 737)">
+        <text class="entry" textLength="632.8" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Network and memory forensics</text>
+        <g style="animation:p2l4 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p2l4c 9s -1.65s steps(1,end) infinite">
+            <rect class="caret" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(42 791)" style="animation: p2l5m 9s -1.65s steps(1) infinite">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 791)">
+        <text class="entry" textLength="858.8" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Game forensics &amp; performance telemetry</text>
+        <g style="animation:p2l5 9s -1.65s linear infinite both">
+          <rect x="-1" y="-35" width="1100" height="46" fill="#0c0b0c"/>
+          <g style="animation:p2l5c 9s -1.65s steps(1,end) infinite">
+            <rect class="blink" x="1" y="-29" width="19" height="35" fill="#ff523d"/>
+          </g>
+        </g>
+      </g>
+    </g>
+      <g transform="translate(36 823)">
+        <rect width="1048" height="5" fill="#372322"/>
+        <rect class="timebar" width="1048" height="5" fill="#ff4b31"/>
+      </g>
+    </g>
+    <g class="snapshot">
+      <text x="1079" y="426" fill="#ffeacf" text-anchor="end" font-size="28" letter-spacing="2">STILL</text>
+      <g transform="translate(416 514)">
+        <text class="entry" textLength="339" lengthAdjust="spacingAndGlyphs" fill="#fff2d9">cat profile.txt</text>
+      </g>
+      <g transform="translate(42 575)">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 575)">
+        <text class="entry" textLength="700.6" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Red teaming &amp; threat simulation</text>
+      </g>
+      <g transform="translate(42 629)">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 629)">
+        <text class="entry" textLength="813.6" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Cloud security &amp; real-time detection</text>
+      </g>
+      <g transform="translate(42 683)">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 683)">
+        <text class="entry" textLength="768.4" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Network, memory and game forensics</text>
+      </g>
+      <g transform="translate(42 737)">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 737)">
+        <text class="entry" textLength="791" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Wireshark / Volatility / Burp Suite</text>
+      </g>
+      <g transform="translate(42 791)">
+        <path d="M2 -17H24M13 -28V-6" stroke="#ff503c" stroke-width="5"/>
+      </g>
+      <g transform="translate(92 791)">
+        <text class="entry" textLength="700.6" lengthAdjust="spacingAndGlyphs" fill="#f5e8cb">Python / Go / Bash / C++ / Java</text>
+      </g>
+    </g>
+  </g>
+</svg>
