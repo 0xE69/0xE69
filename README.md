@@ -1,11 +1,10 @@
-<img src="./assets/station.webp" width="100%" alt="0xE69 — Station 3689 kHz. A hooded operator listens beneath a red sun.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/0xE69/0xE69/main/assets/transmitter.svg#still">
+  <img src="./assets/transmitter.svg" width="100%" alt="0xE69 — Red Team Operator and Cybersecurity Analyst. Station 3689 kHz.">
+</picture>
 
 <p align="center">
-  <strong>Cybersecurity&nbsp;Analyst &nbsp;//&nbsp; Red&nbsp;Team&nbsp;Operator</strong><br>
-  <samp>EMPLOYER ████████ &nbsp; / &nbsp; FORTUNE 100</samp>
-</p>
-
-<p align="center">
+  <samp>FORTUNE 100 &nbsp; // &nbsp; ORG ████████</samp><br>
   <a href="mailto:brad@nexusnode.com">Email</a> ·
   <a href="https://www.linkedin.com/in/bradh233/">LinkedIn</a> ·
   <a href="https://discord.com/users/170327594133225473">Discord</a> ·
@@ -13,31 +12,63 @@
   <a href="https://ko-fi.com/bradh233">Ko-fi</a>
 </p>
 
-> `03:17:06Z` **CONTROL** &nbsp; “E69, confirm you're inside the perimeter at Pine Ridge.”\
-> `03:17:09Z` **0xE69** &nbsp; “Affirmative. Why?”
+## <img src="./assets/mark.svg" width="27" alt=""> Red team operations
 
-## <img src="./assets/mark.svg" width="27" alt=""> Operator dossier
+I'm **0xE69**, a **Red Team Operator** and **Cybersecurity Analyst** at a **Fortune 100** company. **2udox** on civilian frequencies.
 
-Callsign **0xE69**. **2udox** on civilian frequencies.
+> `CONTROL` &nbsp; “We would've seen that.”\
+> `0xE69` &nbsp; **“Show me the timestamp.”**
 
-After a threat simulation, I lay two timelines side by side. One shows what the red team did. The other shows what the defenders saw.
+I run authorized threat simulations against enterprise systems. At the debrief, two timelines go up on the wall. One shows what the red team did. The other shows what the security operations center saw.
 
-**The gap between those timelines is where I work.**
+**The gap is my job.** I trace the missing signal, help harden the system and run the exercise again.
 
-- **Red cell** &nbsp; I run authorized offensive security exercises in enterprise environments. I trace what went undetected, help harden the systems and run the scenario again.
-- **Watch floor** &nbsp; I build tools and automation frameworks for cloud security, network defense and real-time threat detection. If an alert wakes someone at 03:00, it had better tell them why.
-- **Black box** &nbsp; After hours, I dig into game forensics, memory analysis and performance telemetry. When a player says “I was behind cover,” I want the exact frame where the client and server disagreed.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/0xE69/0xE69/main/assets/dead-air.svg#still">
+  <img src="./assets/dead-air.svg" width="100%" alt="Dead Air, a fictional red team exercise. The first run catches five of six events. The retest catches all six.">
+</picture>
 
 <details>
-<summary><strong>Equipment locker</strong> · Tech stack</summary>
+<summary><strong>Unseal the incident log</strong> · Dead Air</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/0xE69/0xE69/main/assets/incident.svg#still">
+  <img src="./assets/incident.svg" width="100%" alt="Fictional exercise log. At 03:17:16Z two radios claim the callsign 0xE69, one inside Pine Ridge and one outside. Control asks which one got in.">
+</picture>
+
+**After-action report** &nbsp; Six transmissions came through. The watch floor saw five. Two carried the same callsign and timestamp, so the console displayed them as one. On the retest, both appeared.
+
+Then we checked which side of the fence they came from.
+
+</details>
+
+## <img src="./assets/mark.svg" width="27" alt=""> Security dossier
+
+**Offensive security** &nbsp; I play the adversary inside an agreed scope. My favorite question for the blue team is “Which alert made you pick up the phone?”
+
+**Detection engineering** &nbsp; I build security tools and automation frameworks for cloud security, network defense and real-time threat detection. If an alert wakes someone at 03:00, it had better tell them why.
+
+**Network &amp; memory forensics** &nbsp; I follow the evidence from packet captures to memory snapshots. After hours, I use game forensics and performance telemetry to find the exact frame a player swears they were behind cover.
+
+| Field kit | Tools |
+| :--- | :--- |
+| Red team | Cobalt Strike, Metasploit, Impacket, Empire, BeEF |
+| Network | Wireshark, Zeek, Snort, Nmap, Netcat, Plink, Shodan |
+| Forensics | Volatility, Memoryze, Binwalk |
+| Web security | Burp Suite, OWASP ZAP, sqlmap, mitmproxy |
+| Cloud | AWS, Azure, Kubernetes, Terraform, Docker |
+
+**[GitHub Advisory Database](https://github.com/github/advisory-database/pulls?q=is%3Apr+author%3A0xE69)** &nbsp; `INTEL`
+
+One character separates `<` from `<=`. Get it wrong and a patched release can still show up as vulnerable. I submit corrections to version ranges and references in open-source security advisories.
+
+<details>
+<summary><strong>Equipment locker</strong> · Development &amp; research</summary>
 
 | Assignment | Kit |
 | :--- | :--- |
-| Red team | Metasploit, Cobalt Strike, Empire, Impacket, BeEF, Plink, Netcat, Shodan, AMSI bypass research |
-| Network forensics | Wireshark, Nmap, Zeek, Snort, Binwalk |
-| Memory analysis | Volatility, Memoryze |
-| Web security | Burp Suite, OWASP ZAP, sqlmap, mitmproxy |
-| Cloud & delivery | AWS, Azure, Kubernetes, Terraform, Docker, Git, GitHub, GitHub Actions, CI/CD |
+| Research | AMSI bypass research, game forensics, memory analysis, performance telemetry |
+| Delivery | Git, GitHub, GitHub Actions, CI/CD |
 | Languages | Python, Go, Bash, C, C++, C#, Java, JavaScript, TypeScript, R |
 | Applications | Node.js, Express, Flask, Next.js, React, Firebase, MongoDB, MySQL |
 | UI & design | HTML, CSS, Tailwind CSS, Bootstrap, MUI, Figma, VS Code |
@@ -46,11 +77,7 @@ After a threat simulation, I lay two timelines side by side. One shows what the 
 
 **Rules of engagement** &nbsp; Every exercise starts with explicit authorization and an agreed scope. My security work is lawful and ethical. I share it here for education and professional development.
 
-## <img src="./assets/mark.svg" width="27" alt=""> Declassified files
-
-**[GitHub Advisory Database](https://github.com/github/advisory-database/pulls?q=is%3Apr+author%3A0xE69)** &nbsp; `INTEL`
-
-One character separates `<` from `<=`. Get it wrong and a patched release can still show up as vulnerable. I submit corrections to version ranges and references in open-source security advisories.
+## <img src="./assets/mark.svg" width="27" alt=""> Off duty // Survival projects
 
 **[Crafting Dead](https://craftingdead.com/)** &nbsp; `CHERNARUS` &nbsp; [Source](https://github.com/nexusnode/crafting-dead)
 
@@ -74,9 +101,15 @@ An open-world, first-person survival shooter. The infected hunt by sound. Watch 
 
 </details>
 
-<br>
+## <img src="./assets/mark.svg" width="27" alt=""> Pine Ridge // Radio intercept
 
-<img src="./assets/receiver.svg" width="100%" alt="Incoming Morse transmission at 3689 kHz. A transcript follows.">
+> `03:17:06Z` **CONTROL** &nbsp; “E69, confirm you're inside the perimeter at Pine Ridge.”\
+> `03:17:09Z` **0xE69** &nbsp; “Affirmative. Why?”
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/0xE69/0xE69/main/assets/receiver.svg#still">
+  <img src="./assets/receiver.svg" width="100%" alt="Incoming Morse transmission at 3689 kHz. A transcript follows.">
+</picture>
 
 <details>
 <summary><strong>Intercept 02</strong> · Decode transmission</summary>

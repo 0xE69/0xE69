@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+<svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="1100" height="116" viewBox="0 0 1100 116" role="img" aria-labelledby="title desc">
   <title id="title">Station 0xE69 · Receiver 02</title>
   <desc id="desc">Morse at 3689 kHz. .-.. . - / -- . / .. -.</desc>
   <style>
+    #still:target * { animation: none !important }
     text { font-family: Consolas, 'Liberation Mono', monospace; font-weight: bold; fill: #f6edd6 }
     .red { fill: #ff4232 }
     .scan { transform: translateX(403px) }
